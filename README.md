@@ -1,0 +1,2 @@
+# Mini-Blender-C3-A-Real-3D-Modeling-Animation-Studio-on-ESP32-C3
+Mini Blender C3 is an interactive 3D creation environment inspired by Blender, built from scratch in C++ for the ESP32-C3 microcontroller, using a monochrome SSD1306 (128×64) OLED display and a single KY-023 analog joystick.  This is not a predefined animation player, but a genuine real-time 3D creation tool: you can create 3D objects and many more
